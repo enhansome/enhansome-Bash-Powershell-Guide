@@ -52,10 +52,10 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-12-31T20:25:21Z",
-            "open_issues": 1812,
+            "open_issues": 1814,
             "owner": "microsoft",
             "repo": "terminal",
-            "stars": 105803,
+            "stars": 105809,
             "topics": [
               "cmd",
               "command-line",
@@ -90,7 +90,7 @@
             "id": 148682741,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2027-01-01T04:27:18Z",
+            "last_commit": "2027-01-02T04:23:28Z",
             "open_issues": 35,
             "owner": "openshift",
             "repo": "hive",
@@ -111,7 +111,7 @@
             "id": 286818960,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-26T05:22:38Z",
+            "last_commit": "2027-01-02T04:34:56Z",
             "open_issues": 92,
             "owner": "openshift",
             "repo": "sandboxed-containers-operator",
@@ -287,10 +287,10 @@
             "language": "Rust",
             "license": null,
             "last_commit": "2027-01-01T00:48:36Z",
-            "open_issues": 185,
+            "open_issues": 187,
             "owner": "cloud-hypervisor",
             "repo": "cloud-hypervisor",
-            "stars": 6719,
+            "stars": 6724,
             "topics": [
               "cloud-workloads",
               "kvm",
@@ -316,7 +316,7 @@
             "open_issues": 132,
             "owner": "k3s-io",
             "repo": "k3s",
-            "stars": 34874,
+            "stars": 34879,
             "topics": [
               "k8s",
               "kubernetes"
@@ -361,7 +361,7 @@
             "open_issues": 22,
             "owner": "Netflix",
             "repo": "Fenzo",
-            "stars": 696,
+            "stars": 695,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:58.761Z"
@@ -479,7 +479,7 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2025-01-06T08:37:10Z",
-            "open_issues": 35,
+            "open_issues": 37,
             "owner": "Netflix",
             "repo": "chaosmonkey",
             "stars": 17347,
@@ -503,7 +503,7 @@
             "open_issues": 136,
             "owner": "restify",
             "repo": "node-restify",
-            "stars": 10697,
+            "stars": 10695,
             "topics": [
               "rest-api",
               "restify",
@@ -532,7 +532,7 @@
                 "id": 286818960,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-26T05:22:38Z",
+                "last_commit": "2027-01-02T04:34:56Z",
                 "open_issues": 92,
                 "owner": "openshift",
                 "repo": "sandboxed-containers-operator",
@@ -553,7 +553,7 @@
                 "id": 148682741,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2027-01-01T04:27:18Z",
+                "last_commit": "2027-01-02T04:23:28Z",
                 "open_issues": 35,
                 "owner": "openshift",
                 "repo": "hive",
@@ -607,7 +607,7 @@
                 "open_issues": 132,
                 "owner": "k3s-io",
                 "repo": "k3s",
-                "stars": 34874,
+                "stars": 34879,
                 "topics": [
                   "k8s",
                   "kubernetes"
@@ -691,7 +691,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-12-24T08:25:06Z",
-                "open_issues": 373,
+                "open_issues": 378,
                 "owner": "Azure",
                 "repo": "Azurite",
                 "stars": 2329,
@@ -760,7 +760,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T16:53:40.782Z",
+    "last_updated": "2027-01-02T15:43:59.300Z",
     "original_repository_info": {
       "archived": false,
       "description": "Bash/PowerShell Guide",
